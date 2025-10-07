@@ -33,10 +33,10 @@ layout = dbc.Container([
         ),
         dbc.Col(
             dbc.Card([
-                dbc.CardHeader("Yeni İndikatör (Yakında)"),
+                dbc.CardHeader("Getiri Eğrisi"),
                 dbc.CardBody([
-                    html.P("Buraya gelecekte eklenecek yeni analiz aracının açıklaması gelecek."),
-                    dbc.Button("...", color="secondary", disabled=True),
+                    html.P("Getiri eğrisi Russ2000 korelasyonunu gösteren indikatördür.\n"+"\n"),
+                    dbc.Button("İncele", color="primary", href="/yield-curve"),
                 ])
             ]),
             width=6,
